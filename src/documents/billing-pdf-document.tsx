@@ -74,10 +74,10 @@ const styles = StyleSheet.create({
     paddingHorizontal: 5,
     paddingVertical: 7,
   },
-  description: { paddingRight: 8, width: "46%" },
+  description: { paddingRight: 8, width: "49%" },
   quantity: { textAlign: "right", width: "11%" },
-  rate: { textAlign: "right", width: "15%" },
-  net: { textAlign: "right", width: "15%" },
+  rate: { textAlign: "right", width: "13%" },
+  net: { textAlign: "right", width: "14%" },
   vat: { textAlign: "right", width: "13%" },
   period: {
     color: colors.muted,
